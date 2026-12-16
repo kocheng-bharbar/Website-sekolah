@@ -1,0 +1,904 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TK Mitra Pradana — Pendidikan Anak Usia Dini Terakreditasi A</title>
+  <meta name="description" content="Website resmi TK Mitra Pradana — profil sekolah, program pendidikan anak usia dini, galeri kegiatan, pendaftaran siswa baru (PPDB), dan informasi kontak." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="min-h-screen flex flex-col bg-white text-slate-900 antialiased selection:bg-teal-700 selection:text-white">
+
+  <!-- NAVBAR -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-sm border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-8">
+      <a href="#beranda" class="font-display text-xl font-bold tracking-tight text-slate-900 whitespace-nowrap shrink-0 rounded">
+        TK Mitra Pradana
+      </a>
+
+      <nav aria-label="Navigasi Utama" class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
+        <a href="#profil" class="py-2 hover:text-slate-900 underline-offset-4 hover:underline transition-colors">Profil</a>
+        <a href="#program" class="py-2 hover:text-slate-900 underline-offset-4 hover:underline transition-colors">Program</a>
+        <a href="#galeri" class="py-2 hover:text-slate-900 underline-offset-4 hover:underline transition-colors">Galeri</a>
+        <a href="#pendaftaran" class="py-2 hover:text-slate-900 underline-offset-4 hover:underline transition-colors">Pendaftaran</a>
+        <a href="#kontak" class="py-2 hover:text-slate-900 underline-offset-4 hover:underline transition-colors">Kontak</a>
+      </nav>
+
+      <div class="flex items-center gap-3 shrink-0">
+        <a href="#pendaftaran" class="hidden sm:inline-flex items-center justify-center px-4 py-2 text-sm font-semibold text-white bg-teal-700 rounded-lg hover:bg-teal-800 transition-colors min-h-[40px]">
+          Daftar Sekarang
+        </a>
+
+        <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-label="Buka menu navigasi" class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-lg border border-slate-200 text-slate-700 hover:bg-slate-50">
+          <i id="menu-icon-open" data-lucide="menu" class="w-5 h-5"></i>
+          <i id="menu-icon-close" data-lucide="x" class="w-5 h-5 hidden"></i>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 bg-white px-4 py-4">
+      <nav aria-label="Navigasi Seluler" class="flex flex-col gap-1">
+        <a href="#profil" class="mobile-nav-link px-3 py-2.5 text-base font-medium text-slate-700 hover:bg-slate-50 rounded-lg">Profil</a>
+        <a href="#program" class="mobile-nav-link px-3 py-2.5 text-base font-medium text-slate-700 hover:bg-slate-50 rounded-lg">Program</a>
+        <a href="#galeri" class="mobile-nav-link px-3 py-2.5 text-base font-medium text-slate-700 hover:bg-slate-50 rounded-lg">Galeri</a>
+        <a href="#pendaftaran" class="mobile-nav-link px-3 py-2.5 text-base font-medium text-slate-700 hover:bg-slate-50 rounded-lg">Pendaftaran</a>
+        <a href="#kontak" class="mobile-nav-link px-3 py-2.5 text-base font-medium text-slate-700 hover:bg-slate-50 rounded-lg">Kontak</a>
+        <a href="#pendaftaran" class="mobile-nav-link mt-2 inline-flex items-center justify-center px-4 py-2.5 text-sm font-semibold text-white bg-teal-700 rounded-lg hover:bg-teal-800">
+          Daftar Sekarang
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- HERO SECTION -->
+    <section id="beranda" class="bg-white border-b border-slate-200">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-12 lg:pt-14 lg:pb-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
+          <div class="lg:col-span-6 flex flex-col justify-between py-1">
+            <div>
+              <p class="text-xs sm:text-sm font-medium text-slate-500 flex flex-wrap items-center gap-x-2 gap-y-1">
+                <span>Akreditasi A (BAN-PAUD)</span>
+                <span aria-hidden="true">·</span>
+                <span class="font-mono tabular-nums">NPSN 20554321</span>
+                <span aria-hidden="true">·</span>
+                <span>Tahun Ajaran 2026/2027</span>
+              </p>
+
+              <h1 class="mt-5 font-display font-bold tracking-tight text-slate-900 leading-[1.12] hero-title">
+                Tumbuh berani, santun, dan gemar belajar sejak dini.
+              </h1>
+
+              <p class="mt-5 text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl">
+                TK Mitra Pradana menghadirkan pembelajaran berbasis sentra dan permainan bermakna untuk anak usia 2,5 hingga 6 tahun di lingkungan kelas yang terang, aman, dan penuh perhatian personal.
+              </p>
+            </div>
+
+            <div class="mt-8 pt-6 border-t border-slate-100 flex flex-wrap items-center gap-5">
+              <a href="#pendaftaran" class="inline-flex items-center justify-center gap-2 px-6 py-3 text-sm sm:text-base font-semibold text-white bg-teal-700 rounded-lg hover:bg-teal-800 transition-colors min-h-[44px]">
+                <span>Daftar Siswa Baru</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+
+              <a href="#galeri" class="inline-flex items-center justify-center px-3 py-2 text-sm sm:text-base font-semibold text-slate-700 hover:text-teal-800 underline-offset-4 hover:underline transition-colors min-h-[44px]">
+                Lihat Galeri Kegiatan
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <figure class="h-full min-h-[280px] sm:min-h-[340px] rounded-xl overflow-hidden border border-slate-200 bg-slate-100 relative">
+              <img
+                src="assets/images/hero_tk_classroom_1797393808156.jpg"
+                alt="Suasana belajar anak-anak TK Mitra Pradana di ruang kelas sentra seni dan balok bersama ibu guru"
+                class="w-full h-full object-cover aspect-[16/10] lg:aspect-auto"
+              />
+            </figure>
+          </div>
+        </div>
+
+        <div class="mt-10 grid grid-cols-2 lg:grid-cols-4 border border-slate-200 rounded-xl bg-slate-50/70 divide-y lg:divide-y-0 lg:divide-x divide-slate-200">
+          <div class="px-5 py-4 sm:px-6 sm:py-5 border-r border-slate-200 lg:border-r-0">
+            <div class="font-display text-xl sm:text-2xl font-bold text-slate-900 tabular-nums">480+</div>
+            <div class="mt-1 text-xs sm:text-sm text-slate-600">Alumni Sejak 2012</div>
+          </div>
+          <div class="px-5 py-4 sm:px-6 sm:py-5">
+            <div class="font-display text-xl sm:text-2xl font-bold text-slate-900 tabular-nums">1 : 8</div>
+            <div class="mt-1 text-xs sm:text-sm text-slate-600">Rasio Guru &amp; Murid</div>
+          </div>
+          <div class="px-5 py-4 sm:px-6 sm:py-5 border-r border-slate-200 lg:border-r-0">
+            <div class="font-display text-xl sm:text-2xl font-bold text-slate-900 tabular-nums">Akreditasi A</div>
+            <div class="mt-1 text-xs sm:text-sm text-slate-600">Peringkat BAN-PAUD</div>
+          </div>
+          <div class="px-5 py-4 sm:px-6 sm:py-5">
+            <div class="font-display text-xl sm:text-2xl font-bold text-slate-900 tabular-nums">07.30 – 12.00</div>
+            <div class="mt-1 text-xs sm:text-sm text-slate-600">Jam Belajar Inti</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROFIL SEKOLAH -->
+    <section id="profil" class="py-16 lg:py-20 bg-slate-50 border-b border-slate-200">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+          <div class="lg:col-span-5">
+            <p class="text-xs font-medium text-teal-800 tracking-wide">Profil Sekolah · Berdiri Tahun 2012</p>
+            <h2 class="mt-3 font-display text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">
+              Rumah belajar pertama yang menghargai ritme tumbuh setiap anak.
+            </h2>
+            <p class="mt-4 text-base text-slate-600 leading-relaxed">
+              Berdiri sejak 2012 di kawasan Cilandak Timur, TK Mitra Pradana memadukan Kurikulum Merdeka PAUD dengan pendekatan pembelajaran berbasis sentra. Kami percaya setiap anak memiliki keingintahuan alami yang berkembang optimal melalui pengalaman konkret, interaksi hangat, dan rutinitas harian yang terstruktur.
+            </p>
+
+            <div class="mt-8 pt-6 border-t border-slate-200">
+              <h3 class="font-display text-lg font-semibold text-slate-900">Visi Sekolah</h3>
+              <p class="mt-2 text-base text-slate-700 leading-relaxed">
+                “Membentuk generasi anak usia dini yang berkarakter santun, mandiri, gemar bereksplorasi, dan siap melangkah ke jenjang pendidikan dasar dengan rasa ingin tahu yang sehat.”
+              </p>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 bg-white border border-slate-200 rounded-xl p-6 sm:p-8">
+            <h3 class="font-display text-lg font-semibold text-slate-900">Misi Pendidikan TK Mitra Pradana</h3>
+            <ol class="mt-5 divide-y divide-slate-100">
+              <li class="py-4 first:pt-0 flex gap-4">
+                <span class="font-mono text-sm font-medium text-teal-800 tabular-nums shrink-0 pt-0.5">01.</span>
+                <p class="text-sm sm:text-base text-slate-700 leading-relaxed">Menyelenggarakan pembelajaran berbasis sentra dan bermain bermakna yang menghargai keunikan ritme tumbuh kembang setiap anak.</p>
+              </li>
+              <li class="py-4 flex gap-4">
+                <span class="font-mono text-sm font-medium text-teal-800 tabular-nums shrink-0 pt-0.5">02.</span>
+                <p class="text-sm sm:text-base text-slate-700 leading-relaxed">Menanamkan kebiasaan baik, empati sosial, kemandirian sehari-hari, serta kecintaan terhadap budaya Indonesia dan lingkungan alam.</p>
+              </li>
+              <li class="py-4 flex gap-4">
+                <span class="font-mono text-sm font-medium text-teal-800 tabular-nums shrink-0 pt-0.5">03.</span>
+                <p class="text-sm sm:text-base text-slate-700 leading-relaxed">Membangun kemitraan aktif antara guru dan orang tua melalui laporan perkembangan berkala dan kegiatan keluarga di sekolah.</p>
+              </li>
+              <li class="py-4 last:pb-0 flex gap-4">
+                <span class="font-mono text-sm font-medium text-teal-800 tabular-nums shrink-0 pt-0.5">04.</span>
+                <p class="text-sm sm:text-base text-slate-700 leading-relaxed">Menyediakan ruang kelas yang terang, alat peraga edukatif kayu yang aman, serta taman bermain luar ruang yang terawat setiap hari.</p>
+              </li>
+            </ol>
+
+            <div class="mt-8 pt-6 border-t border-slate-200 grid grid-cols-1 sm:grid-cols-3 gap-5">
+              <div>
+                <div class="text-xs text-slate-500">Kurikulum</div>
+                <div class="mt-1 text-sm font-semibold text-slate-900">Merdeka Bermain &amp; Sentra</div>
+              </div>
+              <div>
+                <div class="text-xs text-slate-500">Status Akreditasi</div>
+                <div class="mt-1 text-sm font-semibold text-slate-900">Akreditasi A (BAN-PAUD)</div>
+              </div>
+              <div>
+                <div class="text-xs text-slate-500">Rapor Perkembangan</div>
+                <div class="mt-1 text-sm font-semibold text-slate-900">Portofolio &amp; Konsultasi Berkala</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROGRAM & PENDIDIK -->
+    <section id="program" class="py-16 lg:py-20 bg-white border-b border-slate-200">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl">
+          <p class="text-xs font-medium text-teal-800 tracking-wide">Jenjang &amp; Kurikulum · Tahun Ajaran 2026/2027</p>
+          <h2 class="mt-2 font-display text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">
+            Program belajar bertahap sesuai usia perkembangan.
+          </h2>
+          <p class="mt-3 text-base text-slate-600 leading-relaxed">
+            Setiap jenjang memiliki ruang kelas khusus dengan kapasitas terbatas agar guru dapat mendampingi setiap siswa secara personal.
+          </p>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <!-- KB -->
+          <article class="flex flex-col justify-between bg-white border border-slate-200 rounded-xl p-6 sm:p-7">
+            <div>
+              <div class="flex items-baseline justify-between gap-4 pb-4 border-b border-slate-100">
+                <span class="font-mono text-sm font-medium text-teal-800 tabular-nums">01.</span>
+                <span class="text-xs font-medium text-slate-500 tabular-nums">Usia 2,5 – 4 Tahun</span>
+              </div>
+              <h3 class="mt-4 font-display text-xl font-bold text-slate-900">Kelompok Bermain (KB)</h3>
+              <p class="mt-2 text-xs text-slate-500 leading-relaxed">Senin, Rabu, Jumat · 08.00 – 10.30 WIB</p>
+              <p class="mt-4 text-sm sm:text-base text-slate-600 leading-relaxed">
+                Masa pengenalan lingkungan sosial pertama yang hangat melalui stimulasi sensorik, koordinasi motorik kasar dan halus, serta latihan komunikasi ekspresif.
+              </p>
+              <ul class="mt-5 pt-4 border-t border-slate-100 space-y-2">
+                <li class="text-sm text-slate-700 flex items-start gap-2.5"><span class="text-teal-700 font-semibold">–</span><span>Adaptasi sosial &amp; kemandirian</span></li>
+                <li class="text-sm text-slate-700 flex items-start gap-2.5"><span class="text-teal-700 font-semibold">–</span><span>Stimulasi sensorik &amp; motorik</span></li>
+                <li class="text-sm text-slate-700 flex items-start gap-2.5"><span class="text-teal-700 font-semibold">–</span><span>Lagu, cerita &amp; gerak ritmik</span></li>
+              </ul>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between gap-3">
+              <span class="text-xs text-slate-500">Maks. 12 anak / kelas (2 guru)</span>
+              <a href="#pendaftaran" class="text-xs font-semibold text-teal-800 hover:underline underline-offset-4 py-1.5">Daftar KB</a>
+            </div>
+          </article>
+
+          <!-- TK A -->
+          <article class="flex flex-col justify-between bg-white border border-slate-200 rounded-xl p-6 sm:p-7">
+            <div>
+              <div class="flex items-baseline justify-between gap-4 pb-4 border-b border-slate-100">
+                <span class="font-mono text-sm font-medium text-teal-800 tabular-nums">02.</span>
+                <span class="text-xs font-medium text-slate-500 tabular-nums">Usia 4 – 5 Tahun</span>
+              </div>
+              <h3 class="mt-4 font-display text-xl font-bold text-slate-900">Taman Kanak-Kanak A (TK A)</h3>
+              <p class="mt-2 text-xs text-slate-500 leading-relaxed">Senin – Jumat · 07.30 – 11.15 WIB</p>
+              <p class="mt-4 text-sm sm:text-base text-slate-600 leading-relaxed">
+                Pendalaman belajar berbasis proyek dan sentra konstruksi, bahan alam, seni rupa, serta pengenalan prakeaksaraan dan konsep bilangan melalui permainan konkret.
+              </p>
+              <ul class="mt-5 pt-4 border-t border-slate-100 space-y-2">
+                <li class="text-sm text-slate-700 flex items-start gap-2.5"><span class="text-teal-700 font-semibold">–</span><span>Prakeaksaraan &amp; fonik awal</span></li>
+                <li class="text-sm text-slate-700 flex items-start gap-2.5"><span class="text-teal-700 font-semibold">–</span><span>Eksplorasi sains &amp; berkebun</span></li>
+                <li class="text-sm text-slate-700 flex items-start gap-2.5"><span class="text-teal-700 font-semibold">–</span><span>Kerja sama kelompok kecil</span></li>
+              </ul>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between gap-3">
+              <span class="text-xs text-slate-500">Maks. 16 anak / kelas (2 guru)</span>
+              <a href="#pendaftaran" class="text-xs font-semibold text-teal-800 hover:underline underline-offset-4 py-1.5">Daftar TK A</a>
+            </div>
+          </article>
+
+          <!-- TK B -->
+          <article class="flex flex-col justify-between bg-white border border-slate-200 rounded-xl p-6 sm:p-7">
+            <div>
+              <div class="flex items-baseline justify-between gap-4 pb-4 border-b border-slate-100">
+                <span class="font-mono text-sm font-medium text-teal-800 tabular-nums">03.</span>
+                <span class="text-xs font-medium text-slate-500 tabular-nums">Usia 5 – 6 Tahun</span>
+              </div>
+              <h3 class="mt-4 font-display text-xl font-bold text-slate-900">Taman Kanak-Kanak B (TK B)</h3>
+              <p class="mt-2 text-xs text-slate-500 leading-relaxed">Senin – Jumat · 07.30 – 12.00 WIB</p>
+              <p class="mt-4 text-sm sm:text-base text-slate-600 leading-relaxed">
+                Penguatan kesiapan bersekolah dasar mencakup literasi bertahap, logika matematika sederhana, pengelolaan emosi, tanggung jawab tugas, dan kepercayaan diri tampil.
+              </p>
+              <ul class="mt-5 pt-4 border-t border-slate-100 space-y-2">
+                <li class="text-sm text-slate-700 flex items-start gap-2.5"><span class="text-teal-700 font-semibold">–</span><span>Kesiapan membaca &amp; berhitung</span></li>
+                <li class="text-sm text-slate-700 flex items-start gap-2.5"><span class="text-teal-700 font-semibold">–</span><span>Proyek mini &amp; presentasi</span></li>
+                <li class="text-sm text-slate-700 flex items-start gap-2.5"><span class="text-teal-700 font-semibold">–</span><span>Regulasi diri &amp; kepemimpinan</span></li>
+              </ul>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between gap-3">
+              <span class="text-xs text-slate-500">Maks. 16 anak / kelas (2 guru)</span>
+              <a href="#pendaftaran" class="text-xs font-semibold text-teal-800 hover:underline underline-offset-4 py-1.5">Daftar TK B</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Ekstrakurikuler -->
+        <div class="mt-12 pt-10 border-t border-slate-200">
+          <h3 class="font-display text-xl font-bold text-slate-900">Kegiatan Ekstrakurikuler &amp; Pembiasaan</h3>
+          <p class="mt-1 text-sm text-slate-600">Sudah termasuk dalam program pembelajaran mingguan tanpa biaya tambahan.</p>
+
+          <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            <div class="border border-slate-200 rounded-xl p-5 bg-slate-50/60">
+              <div class="text-xs text-slate-500 tabular-nums">Selasa · 10.30 WIB</div>
+              <h4 class="mt-1.5 font-display text-base font-semibold text-slate-900">Seni Lukis &amp; Kriya</h4>
+              <p class="mt-2 text-sm text-slate-600 leading-relaxed">Eksplorasi cat air, tanah liat, dan kolase bahan daur ulang.</p>
+            </div>
+            <div class="border border-slate-200 rounded-xl p-5 bg-slate-50/60">
+              <div class="text-xs text-slate-500 tabular-nums">Rabu · 09.00 WIB</div>
+              <h4 class="mt-1.5 font-display text-base font-semibold text-slate-900">Berkebun &amp; Sains Alam</h4>
+              <p class="mt-2 text-sm text-slate-600 leading-relaxed">Menanam sayuran organik di kebun sekolah dan mengamati siklus alam.</p>
+            </div>
+            <div class="border border-slate-200 rounded-xl p-5 bg-slate-50/60">
+              <div class="text-xs text-slate-500 tabular-nums">Kamis · 10.00 WIB</div>
+              <h4 class="mt-1.5 font-display text-base font-semibold text-slate-900">Bahasa Inggris Ceria</h4>
+              <p class="mt-2 text-sm text-slate-600 leading-relaxed">Pengenalan kosakata harian melalui lagu, permainan peran, dan buku cerita.</p>
+            </div>
+            <div class="border border-slate-200 rounded-xl p-5 bg-slate-50/60">
+              <div class="text-xs text-slate-500 tabular-nums">Jumat · 09.30 WIB</div>
+              <h4 class="mt-1.5 font-display text-base font-semibold text-slate-900">Tari Nusantara &amp; Angklung</h4>
+              <p class="mt-2 text-sm text-slate-600 leading-relaxed">Melatih kelenturan gerak, rasa irama, dan kecintaan pada budaya daerah.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pendidik & Testimoni -->
+        <div class="mt-14 pt-12 border-t border-slate-200 grid grid-cols-1 lg:grid-cols-12 gap-10">
+          <div class="lg:col-span-7">
+            <h3 class="font-display text-xl font-bold text-slate-900">Tenaga Pendidik Bersertifikat PAUD</h3>
+            <p class="mt-1 text-sm text-slate-600">Seluruh wali kelas berkualifikasi sarjana pendidikan dan terlatih dalam pertolongan pertama anak serta komunikasi positif.</p>
+
+            <div class="mt-6 divide-y divide-slate-200 border border-slate-200 rounded-xl bg-white">
+              <div class="p-4 sm:p-5 flex items-center gap-4">
+                <div class="w-11 h-11 rounded-full bg-teal-50 border border-teal-200 text-teal-800 font-display font-bold text-sm flex items-center justify-center shrink-0">RK</div>
+                <div class="min-w-0">
+                  <div class="font-display font-semibold text-slate-900 text-sm sm:text-base">Dra. Ratna Kusumawardani, M.Pd.</div>
+                  <div class="text-xs sm:text-sm text-slate-600 mt-0.5 flex flex-wrap items-center gap-x-2">
+                    <span class="font-medium text-teal-800">Kepala Sekolah</span>
+                    <span>·</span><span>S2 Pendidikan Anak Usia Dini, UNJ</span>
+                    <span>·</span><span>18 tahun pengalaman</span>
+                  </div>
+                </div>
+              </div>
+              <div class="p-4 sm:p-5 flex items-center gap-4">
+                <div class="w-11 h-11 rounded-full bg-teal-50 border border-teal-200 text-teal-800 font-display font-bold text-sm flex items-center justify-center shrink-0">SN</div>
+                <div class="min-w-0">
+                  <div class="font-display font-semibold text-slate-900 text-sm sm:text-base">Siti Nurhaliza, S.Pd.</div>
+                  <div class="text-xs sm:text-sm text-slate-600 mt-0.5 flex flex-wrap items-center gap-x-2">
+                    <span class="font-medium text-teal-800">Wali Kelas TK B1</span>
+                    <span>·</span><span>S1 PG-PAUD, UNY</span>
+                    <span>·</span><span>9 tahun pengalaman</span>
+                  </div>
+                </div>
+              </div>
+              <div class="p-4 sm:p-5 flex items-center gap-4">
+                <div class="w-11 h-11 rounded-full bg-teal-50 border border-teal-200 text-teal-800 font-display font-bold text-sm flex items-center justify-center shrink-0">NP</div>
+                <div class="min-w-0">
+                  <div class="font-display font-semibold text-slate-900 text-sm sm:text-base">Nadia Pramesti, S.Psi.</div>
+                  <div class="text-xs sm:text-sm text-slate-600 mt-0.5 flex flex-wrap items-center gap-x-2">
+                    <span class="font-medium text-teal-800">Wali Kelas TK A1 &amp; Koordinator Sentra</span>
+                    <span>·</span><span>S1 Psikologi Pendidikan Anak</span>
+                    <span>·</span><span>7 tahun pengalaman</span>
+                  </div>
+                </div>
+              </div>
+              <div class="p-4 sm:p-5 flex items-center gap-4">
+                <div class="w-11 h-11 rounded-full bg-teal-50 border border-teal-200 text-teal-800 font-display font-bold text-sm flex items-center justify-center shrink-0">DP</div>
+                <div class="min-w-0">
+                  <div class="font-display font-semibold text-slate-900 text-sm sm:text-base">Dian Pertiwi, S.Pd.</div>
+                  <div class="text-xs sm:text-sm text-slate-600 mt-0.5 flex flex-wrap items-center gap-x-2">
+                    <span class="font-medium text-teal-800">Wali Kelas Kelompok Bermain</span>
+                    <span>·</span><span>S1 PG-PAUD, UPI Bandung</span>
+                    <span>·</span><span>6 tahun pengalaman</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5">
+            <h3 class="font-display text-xl font-bold text-slate-900">Suara Orang Tua Murid</h3>
+            <p class="mt-1 text-sm text-slate-600">Pengalaman keluarga yang bertumbuh bersama TK Mitra Pradana.</p>
+
+            <div class="mt-6 space-y-5">
+              <blockquote class="border border-slate-200 rounded-xl p-6 bg-slate-50/70">
+                <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+                  “Sebelum masuk TK Mitra Pradana, putra kami sangat pemalu saat bertemu teman baru. Dalam satu semester di kelas Bu Nadia, ia jadi berani bercerita di depan kelas dan antusias setiap pagi berangkat ke sekolah.”
+                </p>
+                <footer class="mt-4 pt-3 border-t border-slate-200/80">
+                  <div class="text-sm font-semibold text-slate-900">Rina Wijaya</div>
+                  <div class="text-xs text-slate-500 mt-0.5">Ibu dari Arka (Siswa TK B, Angkatan 2025/2026)</div>
+                </footer>
+              </blockquote>
+
+              <blockquote class="border border-slate-200 rounded-xl p-6 bg-slate-50/70">
+                <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+                  “Kami menyukai pendekatan belajarnya yang tidak memaksa anak menghafal, tetapi mengajak mereka mencoba langsung—mulai dari menyusun balok hingga berkebun. Laporan perkembangan bulanannya juga sangat rinci.”
+                </p>
+                <footer class="mt-4 pt-3 border-t border-slate-200/80">
+                  <div class="text-sm font-semibold text-slate-900">Hendra Prakoso</div>
+                  <div class="text-xs text-slate-500 mt-0.5">Ayah dari Kirana (Siswi TK A, Angkatan 2025/2026)</div>
+                </footer>
+              </blockquote>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERI KEGIATAN -->
+    <section id="galeri" class="py-16 lg:py-20 bg-slate-50 border-b border-slate-200">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+          <div class="max-w-2xl">
+            <p class="text-xs font-medium text-teal-800 tracking-wide">Dokumentasi Kegiatan · Semester Ganjil 2026/2027</p>
+            <h2 class="mt-2 font-display text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">
+              Galeri kegiatan harian dan eksplorasi siswa.
+            </h2>
+            <p class="mt-3 text-base text-slate-600 leading-relaxed">
+              Potret aktivitas nyata di kelas sentra, pojok literasi, studio seni, dan kebun sekolah TK Mitra Pradana.
+            </p>
+          </div>
+
+          <div id="gallery-filters" role="tablist" aria-label="Filter kategori galeri" class="inline-flex flex-wrap items-center gap-1 p-1 bg-white border border-slate-200 rounded-lg self-start lg:self-auto">
+            <button type="button" data-category="Semua" class="gallery-filter-btn active px-3.5 py-2 text-xs sm:text-sm font-medium rounded-md bg-teal-700 text-white whitespace-nowrap min-h-[38px]">Semua</button>
+            <button type="button" data-category="Belajar & Sentra" class="gallery-filter-btn px-3.5 py-2 text-xs sm:text-sm font-medium rounded-md text-slate-600 hover:text-slate-900 hover:bg-slate-50 whitespace-nowrap min-h-[38px]">Belajar &amp; Sentra</button>
+            <button type="button" data-category="Seni & Literasi" class="gallery-filter-btn px-3.5 py-2 text-xs sm:text-sm font-medium rounded-md text-slate-600 hover:text-slate-900 hover:bg-slate-50 whitespace-nowrap min-h-[38px]">Seni &amp; Literasi</button>
+            <button type="button" data-category="Alam & Outdoor" class="gallery-filter-btn px-3.5 py-2 text-xs sm:text-sm font-medium rounded-md text-slate-600 hover:text-slate-900 hover:bg-slate-50 whitespace-nowrap min-h-[38px]">Alam &amp; Outdoor</button>
+          </div>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div id="gallery-grid" class="contents">
+            <!-- Dirender otomatis oleh script.js dari daftar foto -->
+          </div>
+
+          <aside class="bg-white border border-slate-200 rounded-xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 pb-4 border-b border-slate-100">
+                <h3 class="font-display text-lg font-bold text-slate-900">Agenda Terdekat</h3>
+                <i data-lucide="calendar" class="w-4 h-4 text-teal-700 shrink-0"></i>
+              </div>
+
+              <ul class="mt-4 divide-y divide-slate-100">
+                <li class="py-3.5 first:pt-0">
+                  <div class="font-mono text-xs font-medium text-teal-800 tabular-nums">12 Jan 2027</div>
+                  <div class="mt-1 text-sm font-semibold text-slate-900">Pembukaan Gelombang I PPDB 2026/2027</div>
+                  <p class="mt-1 text-xs text-slate-600 leading-relaxed">Pendaftaran dan jadwal observasi kesiapan anak.</p>
+                </li>
+                <li class="py-3.5">
+                  <div class="font-mono text-xs font-medium text-teal-800 tabular-nums">24 Jan 2027</div>
+                  <div class="mt-1 text-sm font-semibold text-slate-900">Open House &amp; Kelas Percobaan Gratis</div>
+                  <p class="mt-1 text-xs text-slate-600 leading-relaxed">Sabtu pagi pukul 08.30 – 11.00 WIB bersama orang tua.</p>
+                </li>
+                <li class="py-3.5">
+                  <div class="font-mono text-xs font-medium text-teal-800 tabular-nums">06 Feb 2027</div>
+                  <div class="mt-1 text-sm font-semibold text-slate-900">Panen Raya Kebun Sekolah</div>
+                  <p class="mt-1 text-xs text-slate-600 leading-relaxed">Siswa TK A &amp; TK B memanen selada bersama orang tua.</p>
+                </li>
+                <li class="py-3.5 last:pb-0">
+                  <div class="font-mono text-xs font-medium text-teal-800 tabular-nums">20 Feb 2027</div>
+                  <div class="mt-1 text-sm font-semibold text-slate-900">Pameran Karya Seni &amp; Buku Cerita Mini</div>
+                  <p class="mt-1 text-xs text-slate-600 leading-relaxed">Apresiasi hasil karya satu semester di aula sekolah.</p>
+                </li>
+              </ul>
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-slate-100">
+              <a href="#kontak" class="text-xs font-semibold text-teal-800 hover:underline underline-offset-4">
+                Jadwalkan kunjungan Open House →
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <!-- Lightbox Modal Foto -->
+      <div id="lightbox-modal" role="dialog" aria-modal="true" class="hidden fixed inset-0 z-50 bg-slate-950/85 flex items-center justify-center p-4 sm:p-6">
+        <div id="lightbox-content" class="bg-white rounded-xl max-w-4xl w-full overflow-hidden border border-slate-200">
+          <div class="flex items-center justify-between gap-4 px-5 py-3.5 border-b border-slate-200">
+            <div class="text-xs sm:text-sm text-slate-500 flex items-center gap-2 truncate">
+              <span id="lightbox-title" class="font-semibold text-slate-900 truncate"></span>
+              <span>·</span>
+              <span id="lightbox-counter" class="tabular-nums shrink-0"></span>
+            </div>
+            <button id="lightbox-close" type="button" aria-label="Tutup tampilan foto" class="w-10 h-10 rounded-lg inline-flex items-center justify-center text-slate-600 hover:bg-slate-100">
+              <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+          </div>
+
+          <div class="relative bg-slate-100">
+            <img id="lightbox-img" src="" alt="" class="w-full max-h-[65vh] object-contain mx-auto bg-slate-950" />
+            <button id="lightbox-prev" type="button" aria-label="Foto sebelumnya" class="absolute left-3 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-white/90 text-slate-900 hover:bg-white flex items-center justify-center border border-slate-200">
+              <i data-lucide="chevron-left" class="w-5 h-5"></i>
+            </button>
+            <button id="lightbox-next" type="button" aria-label="Foto berikutnya" class="absolute right-3 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-white/90 text-slate-900 hover:bg-white flex items-center justify-center border border-slate-200">
+              <i data-lucide="chevron-right" class="w-5 h-5"></i>
+            </button>
+          </div>
+
+          <div class="px-5 py-4 bg-white border-t border-slate-200">
+            <div id="lightbox-meta" class="text-xs text-slate-500 flex flex-wrap items-center gap-x-2"></div>
+            <p id="lightbox-caption" class="mt-1.5 text-sm text-slate-700 leading-relaxed"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PENDAFTARAN (PPDB) -->
+    <section id="pendaftaran" class="py-16 lg:py-20 bg-white border-b border-slate-200">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+          <div class="max-w-2xl">
+            <p class="text-xs font-medium text-teal-800 tracking-wide">Penerimaan Peserta Didik Baru (PPDB) · Tahun Ajaran 2026/2027</p>
+            <h2 class="mt-2 font-display text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">
+              Pendaftaran siswa baru secara daring dan transparan.
+            </h2>
+            <p class="mt-3 text-base text-slate-600 leading-relaxed">
+              Isi formulir pendaftaran untuk mengamankan kuota kelas KB, TK A, atau TK B, lihat rincian biaya pendidikan, atau periksa bukti pendaftaran Anda.
+            </p>
+          </div>
+
+          <div role="tablist" class="inline-flex flex-wrap items-center gap-1 p-1 bg-slate-100 border border-slate-200 rounded-lg self-start lg:self-auto">
+            <button type="button" data-ppdb-tab="formulir" class="ppdb-tab-btn px-3.5 py-2 text-xs sm:text-sm font-medium rounded-md bg-white text-slate-900 shadow-xs whitespace-nowrap min-h-[38px]">Formulir Pendaftaran</button>
+            <button type="button" data-ppdb-tab="biaya" class="ppdb-tab-btn px-3.5 py-2 text-xs sm:text-sm font-medium rounded-md text-slate-600 hover:text-slate-900 whitespace-nowrap min-h-[38px]">Alur &amp; Rincian Biaya</button>
+            <button type="button" data-ppdb-tab="riwayat" class="ppdb-tab-btn px-3.5 py-2 text-xs sm:text-sm font-medium rounded-md text-slate-600 hover:text-slate-900 whitespace-nowrap min-h-[38px]">Cek Pendaftaran (<span id="records-count">0</span>)</button>
+          </div>
+        </div>
+
+        <!-- TAB 1: FORMULIR -->
+        <div id="tab-formulir" class="ppdb-tab-panel mt-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-4 space-y-6">
+            <div class="border border-slate-200 rounded-xl p-6 bg-slate-50/70">
+              <h3 class="font-display text-lg font-bold text-slate-900">Alur Pendaftaran</h3>
+              <ol class="mt-4 divide-y divide-slate-200/80">
+                <li class="py-3.5 first:pt-0 flex gap-3.5">
+                  <span class="font-mono text-xs font-semibold text-teal-800 pt-0.5 shrink-0">01.</span>
+                  <div>
+                    <div class="text-sm font-semibold text-slate-900">Isi Formulir Daring</div>
+                    <p class="mt-0.5 text-xs text-slate-600 leading-relaxed">Lengkapi data calon siswa dan orang tua untuk memperoleh Nomor Registrasi resmi.</p>
+                  </div>
+                </li>
+                <li class="py-3.5 flex gap-3.5">
+                  <span class="font-mono text-xs font-semibold text-teal-800 pt-0.5 shrink-0">02.</span>
+                  <div>
+                    <div class="text-sm font-semibold text-slate-900">Konfirmasi Jadwal Kunjungan</div>
+                    <p class="mt-0.5 text-xs text-slate-600 leading-relaxed">Tim administrasi menghubungi WhatsApp orang tua maksimal 1×24 jam kerja.</p>
+                  </div>
+                </li>
+                <li class="py-3.5 flex gap-3.5">
+                  <span class="font-mono text-xs font-semibold text-teal-800 pt-0.5 shrink-0">03.</span>
+                  <div>
+                    <div class="text-sm font-semibold text-slate-900">Observasi Bermain (30 Menit)</div>
+                    <p class="mt-0.5 text-xs text-slate-600 leading-relaxed">Calon siswa bermain bersama guru kelas untuk pemetaan kesiapan dan minat.</p>
+                  </div>
+                </li>
+                <li class="py-3.5 last:pb-0 flex gap-3.5">
+                  <span class="font-mono text-xs font-semibold text-teal-800 pt-0.5 shrink-0">04.</span>
+                  <div>
+                    <div class="text-sm font-semibold text-slate-900">Daftar Ulang &amp; Pengukuran Seragam</div>
+                    <p class="mt-0.5 text-xs text-slate-600 leading-relaxed">Penyerahan salinan berkas Akta/KK dan penyelesaian administrasi awal.</p>
+                  </div>
+                </li>
+              </ol>
+            </div>
+
+            <div class="border border-slate-200 rounded-xl p-6 bg-white">
+              <h3 class="font-display text-base font-bold text-slate-900">Persyaratan Berkas</h3>
+              <ul class="mt-3 space-y-2.5 text-xs sm:text-sm text-slate-600 leading-relaxed">
+                <li class="flex items-start gap-2"><span class="text-teal-700 font-bold">–</span><span>Usia calon siswa per Juli 2026: minimal 2,5 tahun (KB), 4 tahun (TK A), atau 5 tahun (TK B).</span></li>
+                <li class="flex items-start gap-2"><span class="text-teal-700 font-bold">–</span><span>Salinan Akta Kelahiran calon siswa dan Kartu Keluarga (diserahkan saat verifikasi berkas di sekolah).</span></li>
+                <li class="flex items-start gap-2"><span class="text-teal-700 font-bold">–</span><span>Pas foto berwarna ukuran 3×4 sebanyak 2 lembar dengan latar belakang polos.</span></li>
+                <li class="flex items-start gap-2"><span class="text-teal-700 font-bold">–</span><span>Mengikuti sesi kunjungan perkenalan (playdate observasi 30 menit) bersama orang tua.</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="lg:col-span-8">
+            <div id="ppdb-receipt" class="hidden border border-teal-200 bg-teal-50/40 rounded-xl p-6 sm:p-8"></div>
+
+            <form id="ppdb-form" novalidate class="border border-slate-200 rounded-xl p-6 sm:p-8 bg-white space-y-6">
+              <div>
+                <h3 class="font-display text-lg font-bold text-slate-900">01. Data Calon Siswa</h3>
+                <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="childName" class="block text-xs font-semibold text-slate-700 mb-1.5">Nama Lengkap Anak <span class="text-rose-700">*</span></label>
+                    <input id="childName" name="childName" type="text" placeholder="Contoh: Kirana Putri Pratama" class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-700" />
+                    <p data-error="childName" class="hidden mt-1 text-xs text-rose-700"></p>
+                  </div>
+                  <div>
+                    <label for="childNickname" class="block text-xs font-semibold text-slate-700 mb-1.5">Nama Panggilan <span class="text-rose-700">*</span></label>
+                    <input id="childNickname" name="childNickname" type="text" placeholder="Contoh: Kirana" class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-700" />
+                    <p data-error="childNickname" class="hidden mt-1 text-xs text-rose-700"></p>
+                  </div>
+                  <div>
+                    <label for="birthPlace" class="block text-xs font-semibold text-slate-700 mb-1.5">Tempat Lahir <span class="text-rose-700">*</span></label>
+                    <input id="birthPlace" name="birthPlace" type="text" placeholder="Contoh: Jakarta" class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-700" />
+                    <p data-error="birthPlace" class="hidden mt-1 text-xs text-rose-700"></p>
+                  </div>
+                  <div>
+                    <label for="birthDate" class="block text-xs font-semibold text-slate-700 mb-1.5">Tanggal Lahir <span class="text-rose-700">*</span></label>
+                    <input id="birthDate" name="birthDate" type="date" class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-lg tabular-nums focus:outline-none focus:ring-2 focus:ring-teal-700" />
+                    <p data-error="birthDate" class="hidden mt-1 text-xs text-rose-700"></p>
+                  </div>
+                  <div>
+                    <label for="gender" class="block text-xs font-semibold text-slate-700 mb-1.5">Jenis Kelamin</label>
+                    <select id="gender" name="gender" class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-lg bg-white focus:outline-none focus:ring-2 focus:ring-teal-700">
+                      <option value="Perempuan">Perempuan</option>
+                      <option value="Laki-laki">Laki-laki</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="program" class="block text-xs font-semibold text-slate-700 mb-1.5">Pilihan Jenjang Program</label>
+                    <select id="program" name="program" class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-lg bg-white focus:outline-none focus:ring-2 focus:ring-teal-700">
+                      <option value="KB">Kelompok Bermain (Usia 2,5 – 4 Tahun)</option>
+                      <option value="TK A" selected>TK A (Usia 4 – 5 Tahun)</option>
+                      <option value="TK B">TK B (Usia 5 – 6 Tahun)</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pt-6 border-t border-slate-200">
+                <h3 class="font-display text-lg font-bold text-slate-900">02. Data Orang Tua / Wali</h3>
+                <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="parentName" class="block text-xs font-semibold text-slate-700 mb-1.5">Nama Lengkap Orang Tua / Wali <span class="text-rose-700">*</span></label>
+                    <input id="parentName" name="parentName" type="text" placeholder="Contoh: Rina Wijaya" class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-700" />
+                    <p data-error="parentName" class="hidden mt-1 text-xs text-rose-700"></p>
+                  </div>
+                  <div>
+                    <label for="parentRelation" class="block text-xs font-semibold text-slate-700 mb-1.5">Hubungan dengan Siswa</label>
+                    <select id="parentRelation" name="parentRelation" class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-lg bg-white focus:outline-none focus:ring-2 focus:ring-teal-700">
+                      <option value="Ibu">Ibu Kandung</option>
+                      <option value="Ayah">Ayah Kandung</option>
+                      <option value="Wali">Wali</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="whatsapp" class="block text-xs font-semibold text-slate-700 mb-1.5">Nomor WhatsApp Aktif <span class="text-rose-700">*</span></label>
+                    <input id="whatsapp" name="whatsapp" type="tel" placeholder="081234567890" class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-lg tabular-nums focus:outline-none focus:ring-2 focus:ring-teal-700" />
+                    <p data-error="whatsapp" class="hidden mt-1 text-xs text-rose-700"></p>
+                  </div>
+                  <div>
+                    <label for="email" class="block text-xs font-semibold text-slate-700 mb-1.5">Alamat Email <span class="text-rose-700">*</span></label>
+                    <input id="email" name="email" type="email" placeholder="nama@email.com" class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-700" />
+                    <p data-error="email" class="hidden mt-1 text-xs text-rose-700"></p>
+                  </div>
+                  <div class="sm:col-span-2">
+                    <label for="address" class="block text-xs font-semibold text-slate-700 mb-1.5">Alamat Domisili Lengkap <span class="text-rose-700">*</span></label>
+                    <textarea id="address" name="address" rows="2" placeholder="Nama jalan, nomor rumah, RT/RW, kelurahan, dan kecamatan" class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-700"></textarea>
+                    <p data-error="address" class="hidden mt-1 text-xs text-rose-700"></p>
+                  </div>
+                  <div class="sm:col-span-2">
+                    <label for="medicalNotes" class="block text-xs font-semibold text-slate-700 mb-1.5">Catatan Kesehatan / Alergi Makanan (Opsional)</label>
+                    <input id="medicalNotes" name="medicalNotes" type="text" placeholder="Contoh: Alergi kacang / tidak ada" class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-700" />
+                  </div>
+                </div>
+              </div>
+
+              <div class="pt-4 border-t border-slate-200">
+                <label class="flex items-start gap-3 cursor-pointer">
+                  <input id="agreed" name="agreed" type="checkbox" class="mt-1 w-4 h-4 rounded border-slate-300 text-teal-700 focus:ring-teal-700" />
+                  <span class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                    Saya menyatakan data yang diisi adalah benar dan bersedia membawa salinan Akta Kelahiran serta Kartu Keluarga saat jadwal verifikasi di TK Mitra Pradana.
+                  </span>
+                </label>
+                <p data-error="agreed" class="hidden mt-1.5 text-xs text-rose-700"></p>
+
+                <div class="mt-6 flex flex-wrap items-center justify-between gap-4">
+                  <span class="text-xs text-slate-500">* Wajib diisi sebelum mengirim formulir</span>
+                  <button type="submit" class="px-6 py-3 text-sm font-semibold text-white bg-teal-700 rounded-lg hover:bg-teal-800 transition-colors min-h-[44px]">
+                    Kirim Formulir Pendaftaran
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- TAB 2: RINCIAN BIAYA -->
+        <div id="tab-biaya" class="ppdb-tab-panel hidden mt-10 space-y-8">
+          <div class="border border-slate-200 rounded-xl overflow-hidden bg-white">
+            <div class="px-6 py-5 border-b border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <div>
+                <h3 class="font-display text-lg font-bold text-slate-900">Transparansi Biaya Pendidikan Tahun Ajaran 2026/2027</h3>
+                <p class="text-xs sm:text-sm text-slate-600 mt-0.5">Potongan 10% Uang Pangkal untuk pendaftar Gelombang I atau saudara kandung siswa aktif.</p>
+              </div>
+              <button type="button" data-switch-tab="formulir" class="text-xs sm:text-sm font-semibold text-teal-800 hover:underline underline-offset-4 self-start sm:self-auto">
+                Isi Formulir Sekarang →
+              </button>
+            </div>
+
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="bg-slate-50 border-b border-slate-200 text-xs font-semibold text-slate-600">
+                    <th class="px-6 py-3.5">Komponen Biaya</th>
+                    <th class="px-6 py-3.5">Kelompok Bermain</th>
+                    <th class="px-6 py-3.5">TK A &amp; TK B</th>
+                    <th class="px-6 py-3.5">Keterangan</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200 text-sm">
+                  <tr class="hover:bg-slate-50/50">
+                    <td class="px-6 py-4 font-semibold text-slate-900">Formulir &amp; Observasi Kesiapan Anak</td>
+                    <td class="px-6 py-4 font-mono text-slate-800 tabular-nums whitespace-nowrap">Rp 200.000</td>
+                    <td class="px-6 py-4 font-mono text-slate-800 tabular-nums whitespace-nowrap">Rp 200.000</td>
+                    <td class="px-6 py-4 text-slate-600 text-xs sm:text-sm">Dibayarkan satu kali saat verifikasi pendaftaran</td>
+                  </tr>
+                  <tr class="hover:bg-slate-50/50">
+                    <td class="px-6 py-4 font-semibold text-slate-900">Uang Pangkal &amp; Fasilitas Pembelajaran</td>
+                    <td class="px-6 py-4 font-mono text-slate-800 tabular-nums whitespace-nowrap">Rp 4.200.000</td>
+                    <td class="px-6 py-4 font-mono text-slate-800 tabular-nums whitespace-nowrap">Rp 5.500.000</td>
+                    <td class="px-6 py-4 text-slate-600 text-xs sm:text-sm">Berlaku selama masa studi (dapat dicicil 2×)</td>
+                  </tr>
+                  <tr class="hover:bg-slate-50/50">
+                    <td class="px-6 py-4 font-semibold text-slate-900">Seragam (3 Setel) &amp; Perlengkapan Seni</td>
+                    <td class="px-6 py-4 font-mono text-slate-800 tabular-nums whitespace-nowrap">Rp 850.000</td>
+                    <td class="px-6 py-4 font-mono text-slate-800 tabular-nums whitespace-nowrap">Rp 950.000</td>
+                    <td class="px-6 py-4 text-slate-600 text-xs sm:text-sm">Termasuk seragam harian, olahraga, batik, dan alat seni</td>
+                  </tr>
+                  <tr class="hover:bg-slate-50/50">
+                    <td class="px-6 py-4 font-semibold text-slate-900">SPP Bulanan</td>
+                    <td class="px-6 py-4 font-mono text-slate-800 tabular-nums whitespace-nowrap">Rp 650.000</td>
+                    <td class="px-6 py-4 font-mono text-slate-800 tabular-nums whitespace-nowrap">Rp 780.000</td>
+                    <td class="px-6 py-4 text-slate-600 text-xs sm:text-sm">Sudah termasuk kegiatan ekstrakurikuler &amp; bahan praktik</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 3: RIWAYAT PENDAFTARAN -->
+        <div id="tab-riwayat" class="ppdb-tab-panel hidden mt-10 border border-slate-200 rounded-xl p-6 sm:p-8 bg-slate-50/50">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-slate-200">
+            <div>
+              <h3 class="font-display text-lg font-bold text-slate-900">Riwayat Pendaftaran Tersimpan</h3>
+              <p class="text-xs sm:text-sm text-slate-600 mt-0.5">Data pendaftaran yang Anda kirimkan melalui perangkat ini tersimpan otomatis.</p>
+            </div>
+            <div class="relative w-full sm:w-72">
+              <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+              <input id="search-records" type="search" placeholder="Cari nomor PPDB atau nama..." class="w-full pl-9 pr-3.5 py-2 text-sm bg-white border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-700" />
+            </div>
+          </div>
+
+          <div id="records-list" class="mt-6"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KONTAK & SCHOOL TOUR -->
+    <section id="kontak" class="py-16 lg:py-20 bg-slate-50 border-b border-slate-200">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl">
+          <p class="text-xs font-medium text-teal-800 tracking-wide">Informasi Kontak &amp; Lokasi Sekolah</p>
+          <h2 class="mt-2 font-display text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">
+            Kunjungi lingkungan belajar kami atau hubungi panitia PPDB.
+          </h2>
+          <p class="mt-3 text-base text-slate-600 leading-relaxed">
+            Orang tua dipersilakan meninjau ruang kelas sentra, area bermain luar ruang, dan berdiskusi langsung bersama kepala sekolah.
+          </p>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-6 bg-white border border-slate-200 rounded-xl p-6 sm:p-8 space-y-6">
+            <div>
+              <h3 class="font-display text-lg font-bold text-slate-900">Sekretariat TK Mitra Pradana</h3>
+              <p class="mt-1 text-xs text-slate-500">Akreditasi A (BAN-PAUD) · NPSN 20554321</p>
+            </div>
+
+            <dl class="divide-y divide-slate-100 text-sm">
+              <div class="py-4 first:pt-0 flex items-start gap-3.5">
+                <i data-lucide="map-pin" class="w-5 h-5 text-teal-700 shrink-0 mt-0.5"></i>
+                <div>
+                  <dt class="text-xs font-semibold text-slate-500">Alamat Sekolah</dt>
+                  <dd class="mt-1 text-slate-800 leading-relaxed">Jl. Taman Pendidikan No. 28, Kel. Cilandak Timur, Kec. Pasar Minggu, Jakarta Selatan 12560</dd>
+                  <dd class="mt-1 text-xs text-slate-500">Akses mudah dari Jl. TB Simatupang &amp; Area Parkir Khusus Antar-Jemput</dd>
+                </div>
+              </div>
+
+              <div class="py-4 flex items-start gap-3.5">
+                <i data-lucide="clock" class="w-5 h-5 text-teal-700 shrink-0 mt-0.5"></i>
+                <div>
+                  <dt class="text-xs font-semibold text-slate-500">Jam Operasional</dt>
+                  <dd class="mt-1 text-slate-800 tabular-nums">Senin – Jumat, 07.00 – 14.00 WIB</dd>
+                  <dd class="mt-0.5 text-slate-700 tabular-nums">Sabtu, 08.00 – 11.30 WIB (Layanan PPDB &amp; Kunjungan)</dd>
+                </div>
+              </div>
+
+              <div class="py-4 flex items-start gap-3.5">
+                <i data-lucide="phone" class="w-5 h-5 text-teal-700 shrink-0 mt-0.5"></i>
+                <div>
+                  <dt class="text-xs font-semibold text-slate-500">Telepon &amp; WhatsApp PPDB</dt>
+                  <dd class="mt-1 text-slate-800 tabular-nums">Kantor: <a href="tel:02178245190" class="font-medium hover:underline">(021) 7824-5190</a></dd>
+                  <dd class="mt-0.5 text-slate-800 tabular-nums">WhatsApp Admin: <span class="font-medium">0812-8450-2910</span></dd>
+                </div>
+              </div>
+
+              <div class="py-4 last:pb-0 flex items-start gap-3.5">
+                <i data-lucide="mail" class="w-5 h-5 text-teal-700 shrink-0 mt-0.5"></i>
+                <div>
+                  <dt class="text-xs font-semibold text-slate-500">Pos-el Resmi (Email)</dt>
+                  <dd class="mt-1"><a href="mailto:info@tkmitrapradana.sch.id" class="text-teal-800 font-medium hover:underline underline-offset-4">info@tkmitrapradana.sch.id</a></dd>
+                </div>
+              </div>
+            </dl>
+
+            <div class="pt-4 border-t border-slate-100 flex flex-wrap gap-3">
+              <a href="https://wa.me/6281284502910?text=Halo%20Admin%20TK%20Mitra%20Pradana%2C%20saya%20ingin%20bertanya%20mengenai%20informasi%20pendaftaran%20siswa%20baru%20TA%202026%2F2027." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 text-sm font-semibold text-white bg-teal-700 rounded-lg hover:bg-teal-800 transition-colors min-h-[42px]">
+                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                <span>Chat WhatsApp Admin</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 bg-white border border-slate-200 rounded-xl p-6 sm:p-8">
+            <h3 class="font-display text-lg font-bold text-slate-900">Jadwalkan Kunjungan Sekolah (School Tour)</h3>
+            <p class="mt-1 text-sm text-slate-600">Pilih hari kunjungan agar guru pendamping dapat menyambut keluarga Anda secara langsung.</p>
+
+            <div id="tour-confirmed" class="hidden mt-6 border border-teal-200 bg-teal-50/50 rounded-xl p-5"></div>
+
+            <form id="tour-form" novalidate class="mt-6 space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="tourParent" class="block text-xs font-semibold text-slate-700 mb-1.5">Nama Orang Tua / Wali <span class="text-rose-700">*</span></label>
+                  <input id="tourParent" type="text" placeholder="Contoh: Hendra Prakoso" class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-700" />
+                </div>
+                <div>
+                  <label for="tourWa" class="block text-xs font-semibold text-slate-700 mb-1.5">Nomor WhatsApp <span class="text-rose-700">*</span></label>
+                  <input id="tourWa" type="tel" placeholder="081234567890" class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-lg tabular-nums focus:outline-none focus:ring-2 focus:ring-teal-700" />
+                </div>
+                <div>
+                  <label for="tourDate" class="block text-xs font-semibold text-slate-700 mb-1.5">Tanggal Kunjungan <span class="text-rose-700">*</span></label>
+                  <input id="tourDate" type="date" class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-lg tabular-nums focus:outline-none focus:ring-2 focus:ring-teal-700" />
+                </div>
+                <div>
+                  <label for="tourSlot" class="block text-xs font-semibold text-slate-700 mb-1.5">Pilihan Waktu</label>
+                  <select id="tourSlot" class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-lg bg-white focus:outline-none focus:ring-2 focus:ring-teal-700">
+                    <option value="09.00 – 10.00 WIB">09.00 – 10.00 WIB</option>
+                    <option value="10.30 – 11.30 WIB">10.30 – 11.30 WIB</option>
+                    <option value="13.00 – 14.00 WIB">13.00 – 14.00 WIB (Senin–Jumat)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="tourProgram" class="block text-xs font-semibold text-slate-700 mb-1.5">Minat Jenjang Kelas</label>
+                <select id="tourProgram" class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-lg bg-white focus:outline-none focus:ring-2 focus:ring-teal-700">
+                  <option value="Kelompok Bermain (KB)">Kelompok Bermain (KB)</option>
+                  <option value="TK A" selected>TK A</option>
+                  <option value="TK B">TK B</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="tourNotes" class="block text-xs font-semibold text-slate-700 mb-1.5">Pertanyaan atau Catatan Tambahan (Opsional)</label>
+                <textarea id="tourNotes" rows="2" placeholder="Contoh: Ingin melihat kelas TK A dan berdiskusi tentang jam antar-jemput" class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-700"></textarea>
+              </div>
+
+              <p id="tour-error" class="hidden text-xs text-rose-700"></p>
+
+              <div class="pt-2 flex items-center justify-between gap-4">
+                <span class="text-xs text-slate-500">Kunjungan gratis tanpa komitmen</span>
+                <button type="submit" class="px-5 py-2.5 text-sm font-semibold text-white bg-slate-900 rounded-lg hover:bg-slate-800 transition-colors min-h-[42px]">
+                  Kirim Jadwal Kunjungan
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-white py-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-start justify-between gap-8 pb-8 border-b border-slate-200">
+        <div class="max-w-sm">
+          <div class="font-display text-lg font-bold text-slate-900">TK Mitra Pradana</div>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            Lembaga Pendidikan Anak Usia Dini terakreditasi A dengan pendekatan bermain bermakna dan penguatan karakter sejak 2012.
+          </p>
+          <p class="mt-3 text-xs text-slate-500 tabular-nums">NPSN 20554321 · Akreditasi A (BAN-PAUD)</p>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-8 text-sm">
+          <div>
+            <div class="font-semibold text-slate-900">Navigasi</div>
+            <ul class="mt-3 space-y-2 text-slate-600">
+              <li><a href="#profil" class="hover:text-slate-900">Profil Sekolah</a></li>
+              <li><a href="#program" class="hover:text-slate-900">Program Kelas</a></li>
+              <li><a href="#galeri" class="hover:text-slate-900">Galeri Kegiatan</a></li>
+              <li><a href="#pendaftaran" class="hover:text-slate-900">Pendaftaran PPDB</a></li>
+            </ul>
+          </div>
+          <div>
+            <div class="font-semibold text-slate-900">Jenjang</div>
+            <ul class="mt-3 space-y-2 text-slate-600">
+              <li>Kelompok Bermain</li>
+              <li>Taman Kanak-Kanak A</li>
+              <li>Taman Kanak-Kanak B</li>
+            </ul>
+          </div>
+          <div class="col-span-2 sm:col-span-1">
+            <div class="font-semibold text-slate-900">Kontak</div>
+            <ul class="mt-3 space-y-2 text-slate-600">
+              <li class="tabular-nums">(021) 7824-5190</li>
+              <li class="tabular-nums">WA 0812-8450-2910</li>
+              <li>info@tkmitrapradana.sch.id</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-xs text-slate-500">
+        <p>© <span id="footer-year"></span> TK Mitra Pradana. Seluruh hak cipta dilindungi.</p>
+        <p>Jl. Taman Pendidikan No. 28, Kel. Cilandak Timur, Kec. Pasar Minggu, Jakarta Selatan 12560</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
