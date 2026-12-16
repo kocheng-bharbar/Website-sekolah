@@ -1,3 +1,8 @@
+import imgBalok from '../assets/images/galeri_bermain_balok_1797393809000.jpg';
+import imgMelukis from '../assets/images/galeri_melukis_seni_1797393808569.jpg';
+import imgMembaca from '../assets/images/galeri_membaca_cerita_1797393808533.jpg';
+import imgBerkebun from '../assets/images/galeri_berkebun_outdoor_1797393808712.jpg';
+
 export interface ProgramItem {
   number: string;
   id: 'KB' | 'TK A' | 'TK B';
