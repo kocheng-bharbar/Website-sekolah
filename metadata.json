@@ -1,0 +1,6 @@
+{
+  "name": "TK Mitra Pradana",
+  "description": "Website resmi TK Mitra Pradana — profil sekolah, program pendidikan anak usia dini, galeri kegiatan, pendaftaran siswa baru (PPDB), dan informasi kontak.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
